@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maldição da CLT</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: black;
+      color: white;
+      font-family: 'Arial Black', Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px red;
+    }
+    p {
+      font-size: 1.5rem;
+      margin-bottom: 40px;
+      text-shadow: 0 0 5px orange;
+    }
+    img {
+      max-width: 300px;
+      filter: drop-shadow(0 0 10px red);
+      margin-bottom: 30px;
+      border: 4px solid red;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>NAOOOOOOOOOOOO CLT MALDITA VC ME PEGOU!</h1>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Logo_CLT.svg/1024px-Logo_CLT.svg.png" alt="Logo CLT" />
+  <p>SE VC ESCUTOU IRA TER A MALDIÇÃO DA CLT POR 90 ANOS.</p>
+
+  <audio id="audio" autoplay>
+    <source src="https://cdn.pixabay.com/download/audio/2022/02/21/audio_45c460825b.mp3?filename=glass-breaking-126996.mp3" type="audio/mpeg" />
+    Seu navegador não suporta o elemento de áudio.
+  </audio>
+
+  <script>
+    const audio = document.getElementById('audio');
+    audio.volume = 1.0; // Volume máximo (estourado)
+    audio.play().catch(() => {
+      // Alguns navegadores bloqueiam autoplay sem interação, tenta ativar após clique
+      document.body.addEventListener('click', () => audio.play());
+    });
+  </script>
+</body>
+</html>
+
+
+
